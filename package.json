@@ -9,8 +9,8 @@
   },
   "dependencies": {
     "@inkline/inkline": "^4.7.2",
-    "markdown-it": "^14.1.1",
     "vue": "^3.5.30",
+    "markdown-it": "^14.1.1",
     "vue-markdown-render": "^2.3.0",
     "vue-router": "^5.0.3"
   },
@@ -23,6 +23,6 @@
     "vite": "^8.0.0"
   },
   "overrides": {
-    "tar": ">=8.0.2"
+    "tar": "^8.0.2"
   }
 }
