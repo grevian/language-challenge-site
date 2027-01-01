@@ -11,7 +11,7 @@
     "@inkline/inkline": "^4.7.2",
     "vue": "^3.5.30",
     "vue-markdown-render": "^3.0.0",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@inkline/config": "^1.9.1",
