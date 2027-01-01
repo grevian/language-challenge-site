@@ -16,7 +16,7 @@
   "devDependencies": {
     "@inkline/config": "^1.9.1",
     "@inkline/plugin": "^1.5.2",
-    "@vitejs/plugin-vue": "^6.0.5",
+    "@vitejs/plugin-vue": "^6.1.2",
     "sass": "^1.109.0",
     "vite": "^8.0.0"
   },
